@@ -8,8 +8,6 @@ import { Rocket } from "lucide-react";
 import { ContactRound } from "lucide-react";
 import { Album } from "lucide-react";
 import { Star } from "lucide-react";
-import { Facebook } from "lucide-react";
-import { Instagram } from "lucide-react";
 import { Linkedin } from "lucide-react";
 import { Github } from "lucide-react";
 import { Mail } from "lucide-react";
@@ -30,9 +28,9 @@ export default function Home() {
     {
       title: "Ofertante",
       price: "R$10,00",
-      bgColor: "bg-[#F5F5F5]",
-      buttonColor: "bg-[#5271FF] text-white",
-      logo: "/logo-dark.png",
+      bgColor: "bg-[#EAF2EE]",
+      buttonColor: "bg-[#2D6A4F] text-white",
+      logo: "/ceifeiro-logo.svg",
       features: [
         "Nome no hall de lendas",
         "Cursos extras (informática, design, social media, gestão)",
@@ -41,9 +39,9 @@ export default function Home() {
     {
       title: "Bronze",
       price: "R$49,99",
-      bgColor: "bg-[#5271FF] text-white",
-      buttonColor: "bg-white text-[#5271FF]",
-      logo: "/logo.png",
+      bgColor: "bg-[#2D6A4F] text-white",
+      buttonColor: "bg-white text-[#2D6A4F]",
+      logo: "/ceifeiro-logo-negativo.svg",
       features: [
         "Tudo do starter",
         "Certificado de conclusão de todos os cursos extras",
@@ -52,9 +50,9 @@ export default function Home() {
     {
       title: "Prata",
       price: "R$299,00",
-      bgColor: "bg-[#F5F5F5]",
-      buttonColor: "bg-[#5271FF] text-white",
-      logo: "/logo-dark.png",
+      bgColor: "bg-[#EAF2EE]",
+      buttonColor: "bg-[#2D6A4F] text-white",
+      logo: "/ceifeiro-logo.svg",
       features: [
         "Tudo dos planos anteriores",
         "Suporte VIP",
@@ -64,9 +62,9 @@ export default function Home() {
     {
       title: "Ouro",
       price: "R$499,00",
-      bgColor: "bg-[#F5F5F5]",
-      buttonColor: "bg-[#5271FF] text-white",
-      logo: "/logo-dark.png",
+      bgColor: "bg-[#EAF2EE]",
+      buttonColor: "bg-[#2D6A4F] text-white",
+      logo: "/ceifeiro-logo.svg",
       features: [
         "Tudo dos planos anteriores",
         "Acesso a versões beta",
@@ -76,9 +74,9 @@ export default function Home() {
     {
       title: "Patriarca",
       price: "R$1.000,00",
-      bgColor: "bg-[#F5F5F5]",
-      buttonColor: "bg-[#5271FF] text-white",
-      logo: "/logo-dark.png",
+      bgColor: "bg-[#EAF2EE]",
+      buttonColor: "bg-[#2D6A4F] text-white",
+      logo: "/ceifeiro-logo.svg",
       features: [
         "Tudo dos planos anteriores",
         "Mentoria de gestão da sua igreja",
@@ -96,8 +94,8 @@ export default function Home() {
           <h1 className="text-5xl flex justify-center text-[#1E1E1E]">
             Eleve sua gestão com o
           </h1>
-          <h1 className="text-5xl flex justify-center text-[#5271FF] mt-1">
-            Obreiro Digital
+          <h1 className="text-5xl flex justify-center text-[#2D6A4F] mt-1">
+            Ceifeiro
           </h1>
         </div>
         <div className="mt-[3vh] flex text-center">
@@ -111,12 +109,12 @@ export default function Home() {
         </div>
         <div className="mt-[3vh] xl:mt-[6vh] flex flex-col xl:flex-row xl:items-center xl:gap-8">
           <Link href="/production">
-            <Button className="w-[28vh] h-[5vh] bg-[#5271FF] text-white rounded-lg text-lg font-sans cursor-pointer font-bold">
+            <Button className="w-[28vh] h-[5vh] bg-[#2D6A4F] text-white rounded-lg text-lg font-sans cursor-pointer font-bold">
               Acesse Gratuitamente
             </Button>
           </Link>
           <Link href="/production">
-            <Button className="mt-5 xl:mt-0 w-[28vh] h-[5vh] border-2 bg-transparent cursor-pointer border-[#5271FF] rounded-lg text-[#5271FF] text-lg font-sans font-bold">
+            <Button className="mt-5 xl:mt-0 w-[28vh] h-[5vh] border-2 bg-transparent cursor-pointer border-[#2D6A4F] rounded-lg text-[#2D6A4F] text-lg font-sans font-bold">
               Veja uma demonstração
             </Button>
           </Link>
@@ -133,7 +131,7 @@ export default function Home() {
         <div className="w-full flex justify-center">
           <Image
             className="w-[100%] h-[25%] xl:w-[80%] xl:h-[50%]"
-            alt="Obreiro Digital"
+            alt="Ceifeiro"
             src="/inicio_page.png"
             height={750}
             width={1200}
@@ -149,7 +147,7 @@ export default function Home() {
               <div className="flex justify-center">
                 <h2 className="text-xl font-bold xl:mb-5 text-[#1E1E1E]">
                   Maior Causa de{" "}
-                  <span className="text-[#5271FF]">Desfiliação</span>
+                  <span className="text-[#2D6A4F]">Desfiliação</span>
                 </h2>
               </div>
               <p className="font-bold font-nunito mt-[2vh] mb-[8vh]">
@@ -164,7 +162,7 @@ export default function Home() {
               <h1 className="text-7xl font-bold text-[#1E1E1E]">76%</h1>
               <div className="flex justify-center">
                 <h2 className="text-xl font-bold text-[#1E1E1E]">
-                  dos Novos <span className="text-[#5271FF]">Cristãos</span>
+                  dos Novos <span className="text-[#2D6A4F]">Cristãos</span>
                 </h2>
               </div>
               <p className="font-nunito font-bold mt-[2vh] xl:mb-0 mb-[8vh]">
@@ -179,7 +177,7 @@ export default function Home() {
               <h1 className="text-7xl font-bold text-[#1E1E1E]">3x</h1>
               <div className="flex justify-center">
                 <h2 className="text-xl font-bold text-[#1E1E1E] font-poppins">
-                  Mais Risco de <span className="text-[#5271FF]">Fechar</span>
+                  Mais Risco de <span className="text-[#2D6A4F]">Fechar</span>
                 </h2>
               </div>
               <p className="font-bold font-nunito mt-[2vh] xl:mb-0 mb-[8vh]">
@@ -203,7 +201,7 @@ export default function Home() {
                     <h1 className="text-5xl pt-8 pb-10 font-bold text-[#1E1E1E]">
                       Por que o
                       <br />
-                      <span className="text-[#5271FF]">Obreiro Digital?</span>
+                      <span className="text-[#2D6A4F]">Ceifeiro?</span>
                     </h1>
                     <h3 className="text-xl font-nunito font-bold text-[#1E1E1E]">
                       Temos como missão não só{" "}
@@ -212,17 +210,17 @@ export default function Home() {
                       <br className="hidden xl:block" />
                       gestão de igrejas, queremos elevar{" "}
                       <br className="hidden xl:block" />o{" "}
-                      <span className="text-[#5271FF]">
+                      <span className="text-[#2D6A4F]">
                         nível da obra do Senhor.
                       </span>
                       <br />
                       <br />
-                      Usar o Obreiro Digital não é apenas{" "}
+                      Usar o Ceifeiro não é apenas{" "}
                       <br className="hidden xl:block" />
                       adquirir um sistema bonito, será
                       <br className="hidden xl:block" />{" "}
-                      <span className="text-[#5271FF]">capacitar</span> Pastores
-                      e Obreiros para <br className="hidden xl:block" />
+                      <span className="text-[#2D6A4F]">capacitar</span> Pastores
+                      e Ceifeiros para <br className="hidden xl:block" />
                       trabalharem na obra do Senhor da{" "}
                       <br className="hidden xl:block" />
                       melhor maneira possível.
@@ -231,7 +229,7 @@ export default function Home() {
 
                   <div>
                     <Link href="/production">
-                      <Button className="bg-[#5271FF] mt-11 w-[19vh] text-md font-sans font-bold cursor-pointer">
+                      <Button className="bg-[#2D6A4F] mt-11 w-[19vh] text-md font-sans font-bold cursor-pointer">
                         Conheça o Projeto
                       </Button>
                     </Link>
@@ -240,9 +238,9 @@ export default function Home() {
 
                 <div className="xl:w-[120vh]">
                   <div className="xl:flex flex items-center flex-col xl:justify-evenly xl:flex-row">
-                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#F5F5F5] text-[#1E1E1E] font-bold shadow-md">
+                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#EAF2EE] text-[#1E1E1E] font-bold shadow-md">
                       <CardContent>
-                        <div className="rounded-full bg-[#5271FF] w-13 h-13 text-white flex justify-center items-center">
+                        <div className="rounded-full bg-[#2D6A4F] w-13 h-13 text-white flex justify-center items-center">
                           <ChartColumn />
                         </div>
                         <h1 className="text-2xl xl:text-xl font-bold mt-4 mb-6">
@@ -256,16 +254,16 @@ export default function Home() {
                       </CardContent>
                     </Card>
 
-                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#F5F5F5] text-[#1E1E1E] font-bold shadow-md">
+                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#EAF2EE] text-[#1E1E1E] font-bold shadow-md">
                       <CardContent>
-                        <div className="rounded-full bg-[#5271FF] w-13 h-13 text-white flex justify-center items-center">
+                        <div className="rounded-full bg-[#2D6A4F] w-13 h-13 text-white flex justify-center items-center">
                           <Rocket />
                         </div>
                         <h1 className="text-2xl xl:text-xl font-bold mt-4 mb-6">
                           Eficiência e Agilidade
                         </h1>
                         <p className="font-sans font-bold xl:text-md">
-                          O Obreiro Digital trará a segurança de que a obra do{" "}
+                          O Ceifeiro trará a segurança de que a obra do{" "}
                           Senhor está eficiente e ágil para Pastores e Líderes
                           de Igreja.
                         </p>
@@ -274,9 +272,9 @@ export default function Home() {
                   </div>
 
                   <div className="xl:flex flex items-center flex-col xl:justify-evenly xl:flex-row">
-                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#F5F5F5] text-[#1E1E1E] font-bold shadow-md">
+                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#EAF2EE] text-[#1E1E1E] font-bold shadow-md">
                       <CardContent>
-                        <div className="rounded-full bg-[#5271FF] w-13 h-13 text-white flex justify-center items-center">
+                        <div className="rounded-full bg-[#2D6A4F] w-13 h-13 text-white flex justify-center items-center">
                           <ContactRound />
                         </div>
                         <h1 className="text-2xl xl:text-xl font-bold mt-4 mb-6">
@@ -291,9 +289,9 @@ export default function Home() {
                       </CardContent>
                     </Card>
 
-                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#F5F5F5] text-[#1E1E1E] font-bold shadow-md">
+                    <Card className="mt-11 xl:mr-7 w-[30vh] xl:w-[40vh] xl:h-[40vh] bg-[#EAF2EE] text-[#1E1E1E] font-bold shadow-md">
                       <CardContent>
-                        <div className="rounded-full bg-[#5271FF] w-13 h-13 text-white flex justify-center items-center">
+                        <div className="rounded-full bg-[#2D6A4F] w-13 h-13 text-white flex justify-center items-center">
                           <Album />
                         </div>
                         <h1 className="text-2xl xl:text-xl font-bold mt-4 mb-6">
@@ -316,12 +314,12 @@ export default function Home() {
       {/* recursos */}
       <section id="recursos" className="flex flex-col justify-center items-center font-poppins">
         {/* Gestão Card */}
-        <Card className="w-[40vh] xl:w-[185vh] rounded-3xl h-auto bg-[#5271FF] mb-20 xl:mb-35">
+        <Card className="w-[40vh] xl:w-[185vh] rounded-3xl h-auto bg-[#2D6A4F] mb-20 xl:mb-35">
           <CardContent>
             <div className="text-white text-center flex flex-col items-center font-bold">
               <h3 className="text-lg font-medium">Pastores e Líderes</h3>
               <h1 className="text-4xl">Recursos de</h1>
-              <h1 className="text-[#5271FF] bg-white w-auto text-4xl rounded-lg pr-1 pl-1">
+              <h1 className="text-[#2D6A4F] bg-white w-auto text-4xl rounded-lg pr-1 pl-1">
                 Gestão
               </h1>
             </div>
@@ -335,7 +333,7 @@ export default function Home() {
                       Membros e Departamentos
                     </h1>
                     <Image
-                      alt="Obreiro Digital"
+                      alt="Ceifeiro"
                       src="/carousel.png"
                       height={120}
                       width={800}
@@ -347,7 +345,7 @@ export default function Home() {
                   </CarouselItem>
                   <CarouselItem>
                     <Image
-                      alt="Obreiro Digital"
+                      alt="Ceifeiro"
                       src="/inicio_page.png"
                       height={750}
                       width={1200}
@@ -355,7 +353,7 @@ export default function Home() {
                   </CarouselItem>
                   <CarouselItem>
                     <Image
-                      alt="Obreiro Digital"
+                      alt="Ceifeiro"
                       src="/inicio_page.png"
                       height={750}
                       width={1200}
@@ -372,7 +370,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Membros e Departamentos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/carousel.png"
                   height={120}
                   width={800}
@@ -386,21 +384,21 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Gestão de Pastores</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/gestao de pastores.png"
                   height={750}
                   width={1200}
                   className="w-full h-auto"
                 />
                 <p className="text-[#676767] font-bold">
-                  Gerencie todos os dados e acessos de todos os obreiros e
+                  Gerencie todos os dados e acessos de todos os ceifeiros e
                   voluntários da sua igreja.
                 </p>
               </div>
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Estoque e Pedidos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/estoque.png"
                   height={750}
                   width={1200}
@@ -414,7 +412,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Faça Eventos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/eventos.png"
                   height={750}
                   width={1200}
@@ -428,7 +426,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Controle Financeiro</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/financeiro.png"
                   height={750}
                   width={1200}
@@ -442,7 +440,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col p-10">
                 <h1 className="font-bold text-2xl">Gere Relatórios</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/relatorios.png"
                   height={750}
                   width={1200}
@@ -457,7 +455,7 @@ export default function Home() {
 
             <div className="mt-8 flex justify-center">
               <Link href="/production">
-                <Button className="bg-[#5271FF] border-2 font-sans font-bold text-md hover:bg-white hover:text-[#5271FF] cursor-pointer">
+                <Button className="bg-[#2D6A4F] border-2 font-sans font-bold text-md hover:bg-white hover:text-[#2D6A4F] cursor-pointer">
                   Veja uma Demonstração
                 </Button>
               </Link>
@@ -466,12 +464,12 @@ export default function Home() {
         </Card>
 
         {/* Apoio Card */}
-        <Card className="h-auto w-[40vh] xl:w-[185vh] bg-[#5271FF] rounded-3xl mb-20 xl:mb-35">
+        <Card className="h-auto w-[40vh] xl:w-[185vh] bg-[#2D6A4F] rounded-3xl mb-20 xl:mb-35">
           <CardContent>
             <div className="text-white text-center flex flex-col items-center font-bold">
               <h3 className="text-lg font-medium">Pastores e Líderes</h3>
               <h1 className="text-4xl">Recursos de</h1>
-              <h1 className="text-[#5271FF] bg-white w-auto text-4xl rounded-lg pr-1 pl-1">
+              <h1 className="text-[#2D6A4F] bg-white w-auto text-4xl rounded-lg pr-1 pl-1">
                 Apoio
               </h1>
             </div>
@@ -484,8 +482,8 @@ export default function Home() {
                     <h1 className="font-bold text-lg">Gestão de Visitantes</h1>
                     <Image
                       className="w-[10vh]"
-                      alt="Obreiro Digital"
-                      src="/Visitantes - Obreiro.png"
+                      alt="Ceifeiro"
+                      src="/visitantes mobile.png"
                       height={100}
                       width={800}
                     />
@@ -496,7 +494,7 @@ export default function Home() {
                   </CarouselItem>
                   <CarouselItem>
                     <Image
-                      alt="Obreiro Digital"
+                      alt="Ceifeiro"
                       src="/inicio_page.png"
                       height={120}
                       width={800}
@@ -504,7 +502,7 @@ export default function Home() {
                   </CarouselItem>
                   <CarouselItem>
                     <Image
-                      alt="Obreiro Digital"
+                      alt="Ceifeiro"
                       src="/inicio_page.png"
                       height={750}
                       width={1200}
@@ -522,8 +520,8 @@ export default function Home() {
                 <h1 className="font-bold text-2xl">Gestão de Visitantes</h1>
                 <Image
                   className="w-[20vh]"
-                  alt="Obreiro Digital"
-                  src="/Visitantes - Obreiro.png"
+                  alt="Ceifeiro"
+                  src="/visitantes mobile.png"
                   height={100}
                   width={800}
                 />
@@ -535,7 +533,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col items-center p-10">
                 <h1 className="font-bold text-2xl">Faça Pedidos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/pedidos mobile.png"
                   height={120}
                   width={800}
@@ -548,7 +546,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col items-center p-10">
                 <h1 className="font-bold text-2xl">Acompanhe Eventos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/eventos mobile.png"
                   height={750}
                   width={1200}
@@ -561,7 +559,7 @@ export default function Home() {
               <div className="bg-white h-auto rounded-3xl flex flex-col items-center p-10">
                 <h1 className="font-bold text-2xl">Registre Avisos</h1>
                 <Image
-                  alt="Obreiro Digital"
+                  alt="Ceifeiro"
                   src="/avisos mobile.png"
                   height={750}
                   width={1200}
@@ -576,7 +574,7 @@ export default function Home() {
 
             <div className="mt-8 flex justify-center">
               <Link href="/production">
-                <Button className="bg-[#5271FF] border-2 font-sans font-bold text-md hover:bg-white hover:text-[#5271FF] cursor-pointer">
+                <Button className="bg-[#2D6A4F] border-2 font-sans font-bold text-md hover:bg-white hover:text-[#2D6A4F] cursor-pointer">
                   Veja uma Demonstração
                 </Button>
               </Link>
@@ -593,17 +591,17 @@ export default function Home() {
                 O que os usuários acharam?
               </h3>
               <h1 className="text-4xl xl:text-5xl font-bold mb-3">
-                Confiado em <span className="text-[#5271FF]">Igrejas</span>
+                Confiado em <span className="text-[#2D6A4F]">Igrejas</span>
               </h1>
               <p className="text-md xl:text-md font-sans font-semibold w-48 xl:w-[40%] mb-11">
-                Feedback de alguns usuários que utilizaram o Obreiro Digital em{" "}
+                Feedback de alguns usuários que utilizaram o Ceifeiro em{" "}
                 <br className="hidden xl:block" />
                 suas igrejas:
               </p>
             </div>
 
             <div className="flex flex-col xl:flex-row xl:justify-evenly items-center">
-              <Card className="bg-[#F5F5F5] w-[32vh] xl:w-[50vh] xl:h-[50vh] mb-11 xl:mb-0 shadow-md">
+              <Card className="bg-[#EAF2EE] w-[32vh] xl:w-[50vh] xl:h-[50vh] mb-11 xl:mb-0 shadow-md">
                 <CardContent className="py-2">
                   <h1 className="text-2xl font-bold mb-5">
                     Me ajudou muito <br className="hidden xl:block" /> na gestão
@@ -629,7 +627,7 @@ export default function Home() {
                   </div>
                 </CardContent>
               </Card>
-              <Card className="bg-[#F5F5F5] w-[32vh] xl:w-[50vh] xl:h-[50vh] mb-11 xl:mb-0 shadow-md">
+              <Card className="bg-[#EAF2EE] w-[32vh] xl:w-[50vh] xl:h-[50vh] mb-11 xl:mb-0 shadow-md">
                 <CardContent className="py-2">
                   <h1 className="text-2xl font-bold mb-5">
                     Ampliou bastante <br className="hidden xl:block" /> minha
@@ -656,7 +654,7 @@ export default function Home() {
                   </div>
                 </CardContent>
               </Card>
-              <Card className="bg-[#F5F5F5] w-[32vh] xl:w-[50vh] xl:h-[50vh] shadow-md">
+              <Card className="bg-[#EAF2EE] w-[32vh] xl:w-[50vh] xl:h-[50vh] shadow-md">
                 <CardContent className="py-2">
                   <h1 className="text-2xl font-bold mb-5">
                     Tenho praticidade <br className="hidden xl:block" /> no meu
@@ -696,11 +694,11 @@ export default function Home() {
                 Passo a Passo
               </h3>
               <h1 className="text-4xl xl:text-5xl font-bold">
-                Implementação do <span className="text-[#5271FF]">Sistema</span>
+                Implementação do <span className="text-[#2D6A4F]">Sistema</span>
               </h1>
               <p className="text-sm text-sans font-semibold mt-6">
                 Esses são os passos que a igreja precisa fazer para conseguir
-                <br className="hidden xl:block" /> utilizar o Obreiro Digital
+                <br className="hidden xl:block" /> utilizar o Ceifeiro
                 dentro da gestão pastoral:
               </p>
             </div>
@@ -717,7 +715,7 @@ export default function Home() {
 
               <Image
                 className="w-[10vh] xl:rotate-270 mx-5"
-                alt="Obreiro Digital"
+                alt="Ceifeiro"
                 src="/seta-baixo.png"
                 height={100}
                 width={800}
@@ -734,7 +732,7 @@ export default function Home() {
 
               <Image
                 className="w-[10vh] xl:rotate-270 mx-5"
-                alt="Obreiro Digital"
+                alt="Ceifeiro"
                 src="/seta-baixo.png"
                 height={100}
                 width={800}
@@ -752,7 +750,7 @@ export default function Home() {
 
               <Image
                 className="w-[10vh] xl:rotate-270 mx-5"
-                alt="Obreiro Digital"
+                alt="Ceifeiro"
                 src="/seta-baixo.png"
                 height={100}
                 width={800}
@@ -761,7 +759,7 @@ export default function Home() {
                 <h1 className="mt-11 xl:mb-3 text-7xl font-bold">4.</h1>
                 <h2 className="mt-1 mb-3 text-2xl font-bold">Concluído</h2>
                 <p className="text-base mb-8 font-sans font-semibold text-gray-700">
-                  Agora você e sua igreja estão com o Obreiro Digital em pleno
+                  Agora você e sua igreja estão com o Ceifeiro em pleno
                   funcionamento!
                 </p>
               </div>
@@ -783,49 +781,44 @@ export default function Home() {
 
               <div>
                 <h1 className="text-4xl font-bold mb-10">
-                  O Obreiro Digital é{" "}
-                  <span className="text-[#5271FF]">100% gratuito!</span>
+                  O Ceifeiro é{" "}
+                  <span className="text-[#2D6A4F]">100% gratuito!</span>
                 </h1>
                 <p className="font-sans xl:text-xl font-bold">
                   Todos as funcionalidades de <br className="hidden xl:block" />
                   gestão e apoio estão disponíveis{" "}
                   <br className="hidden xl:block" />
                   gratuitamente e{" "}
-                  <span className="text-[#5271FF]">sem limites</span>
+                  <span className="text-[#2D6A4F]">sem limites</span>
                   <br className="hidden xl:block" /> para o uso sempre.
                   <br />
                   <br />
                   Nosso objetivo é alcançar o <br className="hidden xl:block" />
                   máximo de pessoas possível <br className="hidden xl:block" />{" "}
                   deixando o sistema <br className="hidden xl:block" />
-                  financeiramente <span className="text-[#5271FF]">
+                  financeiramente <span className="text-[#2D6A4F]">
                     viável
                   </span>{" "}
                   a todos!
                 </p>
 
-                {/* <Button className="bg-[#5271FF] pl-6 pr-6 mt-8 mb-8 font-sans text-md font-bold">
+                {/* <Button className="bg-[#2D6A4F] pl-6 pr-6 mt-8 mb-8 font-sans text-md font-bold">
                   Criar Conta
                 </Button> */}
               </div>
             </div>
 
             <div className="flex flex-col items-center mb-5 xl:ml-60 xl:my-25">
-              <Card className="bg-[#5271FF] w-[32vh] xl:w-[60vh] xl:h-[65vh] rounded-3xl ">
+              <Card className="bg-[#2D6A4F] w-[32vh] xl:w-[60vh] xl:h-[65vh] rounded-3xl ">
                 <CardContent className="xl:my-6">
                   <div className="flex flex-row justify-center items-center">
                     <Image
-                      className="w-[5vh] h-[5vh] mr-3"
-                      alt="Obreiro Digital"
-                      src="/logo.png"
-                      height={750}
-                      width={1200}
+                      className="w-[150px] xl:w-[180px] h-auto"
+                      alt="Ceifeiro"
+                      src="/ceifeiro-logo-negativo.svg"
+                      height={48}
+                      width={180}
                     />
-                    <h1 className="text-xl font-bold text-white">
-                      OBREIRO
-                      <br />
-                      DIGITAL
-                    </h1>
                   </div>
 
                   <div className="flex flex-col items-center font-bold">
@@ -858,7 +851,7 @@ export default function Home() {
                 Você pode contribuir com o projeto!
               </h3>
               <h1 className="text-4xl font-bold">
-                Financiamento <span className="text-[#5271FF]">Mensal</span>
+                Financiamento <span className="text-[#2D6A4F]">Mensal</span>
               </h1>
             </div>
 
@@ -877,17 +870,12 @@ export default function Home() {
                           <div>
                             <div className="flex flex-row justify-center items-center mb-5">
                               <Image
-                                className="w-[5.5vh] h-[5.5vh] mr-3"
-                                alt="Obreiro Digital"
+                                className="w-[150px] xl:w-[180px] h-auto"
+                                alt="Ceifeiro"
                                 src={plan.logo}
-                                height={750}
-                                width={1200}
+                                height={48}
+                                width={180}
                               />
-                              <h1 className="text-xl font-bold">
-                                OBREIRO
-                                <br />
-                                DIGITAL
-                              </h1>
                             </div>
 
                             <div className="text-center mb-6">
@@ -935,17 +923,12 @@ export default function Home() {
                     <div>
                       <div className="flex flex-row justify-center items-center mb-5">
                         <Image
-                          className="w-[5.5vh] h-[5.5vh] mr-3"
-                          alt="Obreiro Digital"
+                          className="w-[150px] xl:w-[180px] h-auto"
+                          alt="Ceifeiro"
                           src={plan.logo}
-                          height={750}
-                          width={1200}
+                          height={48}
+                          width={180}
                         />
-                        <h1 className="text-xl font-bold">
-                          OBREIRO
-                          <br />
-                          DIGITAL
-                        </h1>
                       </div>
 
                       <div className="text-center mb-6">
@@ -978,12 +961,12 @@ export default function Home() {
       </section>
 
       <section className="mt-20 text-[#1E1E1E] font-poppins flex flex-col items-center">
-        <Card className="w-[40vh] xl:w-[185vh] rounded-3xl bg-[#5271FF] text-white xl:mb-20">
+        <Card className="w-[40vh] xl:w-[185vh] rounded-3xl bg-[#2D6A4F] text-white xl:mb-20">
           <CardContent className="flex flex-col xl:flex-row xl:items-center">
             <div className="xl:flex xl:flex-col xl:w-1/2 xl:ml-20">
               <h1 className="text-center xl:text-start text-3xl xl:text-4xl font-bold mb-8">
                 Precisa de uma versão <br className="hidden xl:block" />
-                própria do Obreiro Digital?
+                própria do Ceifeiro?
               </h1>
               <h3 className="font-nunito text-center xl:text-start text-lg xl:text-2xl font-semibold xl:font-medium">
                 Entre em contato conosco para <br className="hidden xl:block" />
@@ -994,7 +977,7 @@ export default function Home() {
               {/*Button desktop*/}
               <div className="hidden xl:flex items-center justify-start mt-10 mb-2">
                 <Link href="/production">
-                  <Button className="bg-white text-[#5271FF] w-[20vh] text-md font-sans font-bold cursor-pointer">
+                  <Button className="bg-white text-[#2D6A4F] w-[20vh] text-md font-sans font-bold cursor-pointer">
                     Entre em Contato
                   </Button>
                 </Link>
@@ -1003,8 +986,8 @@ export default function Home() {
             <div className="xl:w-[90vh] flex justify-center">
               <Image
                 className="mr-3"
-                alt="Obreiro Digital"
-                src="/image-obreiro.png"
+                alt="Ceifeiro"
+                src="/ceifeiro-telas.png"
                 height={750}
                 width={1200}
               />
@@ -1012,7 +995,7 @@ export default function Home() {
             {/*Button mobile*/}
             <div className="flex items-center justify-center mt-8 mb-2 xl:hidden">
               <Link href="/production">
-                <Button className="bg-white text-[#5271FF] w-[20vh] cursor-pointer">
+                <Button className="bg-white text-[#2D6A4F] w-[20vh] cursor-pointer">
                   Entre em Contato
                 </Button>
               </Link>
@@ -1028,58 +1011,44 @@ export default function Home() {
           </h3>
           <h1 className="text-[#1E1E1E] font-bold text-4xl">
             Transforme sua administração{" "}
-            <span className="text-[#5271FF]">hoje!</span>
+            <span className="text-[#2D6A4F]">hoje!</span>
           </h1>
         </div>
         <div className="flex flex-col xl:flex-row xl:justify-center items-center">
           <Link href="/production">
-            <Button className="text-white bg-[#5271FF] text-lg font-sans font-bold mb-5 xl:mb-0 xl:mx-5 cursor-pointer">
+            <Button className="text-white bg-[#2D6A4F] text-lg font-sans font-bold mb-5 xl:mb-0 xl:mx-5 cursor-pointer">
               Acesse Gratuitamente
             </Button>
           </Link>
           <Link href="/production">
-            <Button className="bg-transparent border-2 border-[#5271FF] rounded-lg text-[#5271FF] text-lg font-sans font-bold cursor-pointer">
+            <Button className="bg-transparent border-2 border-[#2D6A4F] rounded-lg text-[#2D6A4F] text-lg font-sans font-bold cursor-pointer">
               Veja uma Demonstração
             </Button>
           </Link>
         </div>
       </section>
 
-      <section className="bg-[#5271FF] w-[100%]  font-poppins">
+      <section className="bg-[#2D6A4F] w-[100%]  font-poppins">
         <div className="xl:flex xl:justify-evenly">
           <div className="grid grid-cols-2 xl:flex xl:flex-col text-white pt-12">
             <div className="pl-5">
               <div className="flex items-center">
                 <Image
-                  className="w-[5vh] h-[5vh] mr-3"
-                  alt="Obreiro Digital"
-                  src="/logo.png"
-                  height={750}
-                  width={1200}
+                  className="w-[150px] xl:w-[180px] h-auto"
+                  alt="Ceifeiro"
+                  src="/ceifeiro-logo-negativo.svg"
+                  height={48}
+                  width={180}
                 />
-                <h1 className="text-white text-2xl font-bold">
-                  Obreiro <br />
-                  Digital
-                </h1>
               </div>
 
-              <div className="flex text-[#5271FF] mt-4 gap-1">
-                <div className="rounded-full bg-white w-8 h-8 text-[#5271FF] flex justify-center items-center">
-                  <Link href="https://www.instagram.com/obreirodigital/">
-                    <Facebook className="w-6 h-6" />
-                  </Link>
-                </div>
-                <div className="rounded-full bg-white w-8 h-8 text-[#5271FF] flex justify-center items-center">
-                  <Link href="https://www.instagram.com/obreirodigital/">
-                    <Instagram className="w-6 h-6" />
-                  </Link>
-                </div>
-                <div className="rounded-full bg-white w-8 h-8 text-[#5271FF] flex justify-center items-center">
+              <div className="flex text-[#2D6A4F] mt-4 gap-1">
+                <div className="rounded-full bg-white w-8 h-8 text-[#2D6A4F] flex justify-center items-center">
                   <Link href="https://www.linkedin.com/in/lucas-de-angelo-felipe/">
                     <Linkedin className="w-6 h-6" />
                   </Link>
                 </div>
-                <div className="rounded-full bg-white w-8 h-8 text-[#5271FF] flex justify-center items-center">
+                <div className="rounded-full bg-white w-8 h-8 text-[#2D6A4F] flex justify-center items-center">
                   <Link href="https://github.com/lucasdeangelo?tab=repositories">
                     <Github className="w-6 h-6" />
                   </Link>
@@ -1150,7 +1119,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="pl-5  text-white bg-[#5271FF] w-[100%] h-[100%] xl:flex font-poppins">
+        <div className="pl-5  text-white bg-[#2D6A4F] w-[100%] h-[100%] xl:flex font-poppins">
           <h3 className="text-center text-base w-[100%]">
             © Copyright 2025. Ecle Tech Team. Todos os direitos reservados.
           </h3>

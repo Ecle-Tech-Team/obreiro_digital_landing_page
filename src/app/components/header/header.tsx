@@ -24,22 +24,16 @@ const Header = () => {
 
   return (
     <section className="fixed top-0 left-0 w-full z-50 flex items-center justify-center py-[1vh] bg-transparent">
-      <Card className="bg-[#5271FF] w-[95%] h-[8%] rounded-3xl py-3 font-(family-name:--font-poppins)">
+      <Card className="bg-[#2D6A4F] w-[95%] h-[8%] rounded-3xl py-3 font-(family-name:--font-poppins)">
         <CardContent className="flex justify-between">
           <div className="flex items-center text-xl">
             <Image
-              className=""
-              alt="Obreiro Digital"
-              src="/logo.png"
+              className="w-[150px] xl:w-[180px] h-auto"
+              alt="Ceifeiro"
+              src="/ceifeiro-logo-negativo.svg"
               height={48}
-              width={48}
+              width={180}
             />
-
-            <h1 className="ml-2 text-lg/5 font-bold text-white hidden xl:block">
-              OBREIRO
-              <br />
-              DIGITAL
-            </h1>
           </div>
           <section className="xl:flex xl:items-center w-[100%] justify-around hidden ml-[10vh] text-white font-bold font-title text-lg">
             <button 
@@ -77,7 +71,7 @@ const Header = () => {
               <Button className="text-white font-bold bg-transparent w-[17vh]">
                 Faça Login
               </Button>
-              <Button className="text-[#5271FF] font-bold bg-white w-[17vh]">
+              <Button className="text-[#2D6A4F] font-bold bg-white w-[17vh]">
                 Criar Conta
               </Button>
             </div> */}
@@ -91,21 +85,21 @@ const Header = () => {
               <MenuIcon className="text-white" />
             </Button>
             {isMenuOpen && (
-              <div className="absolute right-0 mt-2 w-80 bg-[#5271FF] text-white rounded-md shadow-lg z-10 ">
+              <div className="absolute right-0 mt-2 w-80 bg-[#2D6A4F] text-white rounded-md shadow-lg z-10 ">
                 <div className="">
                   <Image
-                    className="pl-4 h-[4vh] w-[6vh]"
-                    alt="Obreiro Digital"
-                    src="/logo.png"
-                    height={22}
-                    width={48}
+                    className="pl-4 pt-3 w-[140px] h-auto"
+                    alt="Ceifeiro"
+                    src="/ceifeiro-logo-negativo.svg"
+                    height={48}
+                    width={180}
                   />
                 </div>
                 <ul className="py-1">
                   <li>
                     <button
                       onClick={() => handleMenuClick('inicio')}
-                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#3a5aee]"
+                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#22503C]"
                     >
                       Início
                     </button>
@@ -113,7 +107,7 @@ const Header = () => {
                   <li>
                     <button
                       onClick={() => handleMenuClick('missao')}
-                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#3a5aee]"
+                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#22503C]"
                     >
                       Missão
                     </button>
@@ -121,7 +115,7 @@ const Header = () => {
                   <li>
                     <button
                       onClick={() => handleMenuClick('recursos')}
-                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#3a5aee]"
+                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#22503C]"
                     >
                       Recursos
                     </button>
@@ -129,7 +123,7 @@ const Header = () => {
                   <li>
                     <button
                       onClick={() => handleMenuClick('implementacao')}
-                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#3a5aee]"
+                      className="block w-full text-left px-4 py-2 text-xl font-bold hover:bg-[#22503C]"
                     >
                       Implementação
                     </button>
@@ -137,7 +131,7 @@ const Header = () => {
                   <li>
                     <button
                       onClick={() => handleMenuClick('planos')}
-                      className="block w-full text-left px-4 py-2 pb-4 text-xl font-bold hover:bg-[#3a5aee]"
+                      className="block w-full text-left px-4 py-2 pb-4 text-xl font-bold hover:bg-[#22503C]"
                     >
                       Planos
                     </button>
@@ -145,7 +139,7 @@ const Header = () => {
                   {/* <li>
                     <div className="flex items-center pl-3 pb-4">
                       <Button
-                        className="block px-4  py-2 text-sm font-bold bg-white text-[#5271FF]"
+                        className="block px-4  py-2 text-sm font-bold bg-white text-[#2D6A4F]"
                         onClick={toggleMenu}
                       >
                         Criar Conta
