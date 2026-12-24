@@ -15,7 +15,7 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  title: "Obreiro Digital",
+  title: "Ceifeiro",
   description: "Sistema de Gerenciamento de Igrejas",
 };
 

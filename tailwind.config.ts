@@ -31,7 +31,7 @@ const config: Config = {
       },
       colors: {
         'fundo': "#F5F5F5",
-        'azul': '#5271FF',
+        'marca': '#2D6A4F',
         'cinza': "#D9D9D9",
         'verde': "#30CD36",
         'amarelo': "#FFCF52",
