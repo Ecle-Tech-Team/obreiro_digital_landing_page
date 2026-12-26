@@ -1,36 +1,18 @@
 import type { Metadata } from "next";
-import { Poppins, Nunito } from "next/font/google";
+import { Nunito } from "next/font/google";
 import "./globals.css";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["400", "600", "700"], // ajuste os pesos que precisa
-});
-
-const nunito = Nunito({
-  variable: "--font-nunito",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"], // ajuste os pesos que precisa
-});
+const nunito = Nunito({ variable: "--font-nunito", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Ceifeiro",
-  description: "Sistema de Gerenciamento de Igrejas",
+  title: "Ceifeiro: gestão para igrejas",
+  description: "Membros, ceifeiros, eventos, finanças e estoque da sua igreja em um só lugar.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body
-        className={`${poppins.variable} ${nunito.variable} antialiased`}
-      >
-        {children}
-      </body>
+    <html lang="pt-BR" className={nunito.variable}>
+      <body>{children}</body>
     </html>
   );
 }
