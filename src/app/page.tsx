@@ -31,7 +31,7 @@ const TELAO = [
 
 const PASSOS = [
   ["Cadastro", "Crie a conta da igreja e do pastor responsável."],
-  ["Treinamento", "A liderança aprende a usar o sistema, no ritmo da igreja."],
+  ["Aprendizado", "Guia e vídeos em todos os planos. No Rede, treinamento online com a equipe."],
   ["Registro", "Cadastre membros, ceifeiros e departamentos."],
   ["Pronto", "Os ceifeiros entram pelo celular e a rotina passa para o Ceifeiro."],
 ];
@@ -41,7 +41,7 @@ const DUVIDAS = [
   ["Os ceifeiros precisam de computador?", "Não. O app do ceifeiro foi feito para o celular: eventos, avisos, visitantes e pedidos ficam a um toque."],
   ["Dá para gerenciar as congregações?", "Sim. O pastor da matriz cadastra as igrejas, convida os pastores e acompanha eventos e pedidos de cada uma."],
   ["Quem consegue ver o financeiro?", "Somente quem tem cargo de pastor. Na tela, os valores podem ser ocultados com um toque."],
-  ["Vocês ajudam a começar?", "Sim. Depois do cadastro, a liderança passa por um treinamento para usar o sistema no dia a dia."],
+  ["Vocês ajudam a começar?", "Sim. Todos os planos têm guia e vídeos. No Crescer e no Rede, a equipe importa a sua planilha de membros, e o Rede inclui treinamento online da secretaria e da tesouraria."],
 ];
 
 export default function Inicio() {

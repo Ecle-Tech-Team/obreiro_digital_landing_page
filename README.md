@@ -15,4 +15,11 @@ npm run dev
 | `src/app/globals.css` | Estilos, vindos do desenho "Site" no canvas |
 | `src/app/links.ts` | Endereços dos botões e email de contato |
 
-`NEXT_PUBLIC_SISTEMA_URL` é o endereço do sistema (ex.: `https://app.exemplo.com.br`). Sem ela, "Entrar" e "Começar agora" levam à página "Em breve".
+## Publicar na Vercel
+
+Importe o repositório e mantenha as configurações sugeridas (Next.js, raiz do projeto). As variáveis são opcionais e estão em `.env.example`:
+
+- `NEXT_PUBLIC_SISTEMA_URL`: endereço do sistema. Sem ela, "Entrar" e "Começar agora" levam à página "Em breve".
+- `NEXT_PUBLIC_SITE_URL`: só para forçar um domínio diferente do principal do projeto.
+
+Depois de mudar uma variável, publique de novo: elas entram na página durante a montagem.
