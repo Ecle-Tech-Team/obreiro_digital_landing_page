@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Aparelhos from "./components/Aparelhos";
 import Historia from "./components/Historia";
@@ -7,6 +8,9 @@ import Recursos from "./components/Recursos";
 import Telao from "./components/Telao";
 import Topo from "./components/Topo";
 import { CADASTRAR, EMAIL, ENTRAR, RECUPERAR, SECOES } from "./links";
+
+// O mesmo site também abre em *.vercel.app: o endereço oficial é um só.
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 type Nome = keyof typeof ICONES;
 
@@ -39,7 +43,7 @@ const PASSOS = [
 const DUVIDAS = [
   ["Preciso instalar alguma coisa?", "Não. O Ceifeiro funciona no navegador, tanto no computador quanto no celular."],
   ["Os ceifeiros precisam de computador?", "Não. O app do ceifeiro foi feito para o celular: eventos, avisos, visitantes e pedidos ficam a um toque."],
-  ["Dá para gerenciar as congregações?", "Sim. O pastor da matriz cadastra as igrejas, convida os pastores e acompanha eventos e pedidos de cada uma."],
+  ["Dá para gerenciar as congregações?", "Sim. O pastor da matriz cadastra as igrejas, convida os pastores, publica eventos e avisos para todas e responde aos pedidos. A lista de membros e o financeiro ficam só com cada igreja."],
   ["Quem consegue ver o financeiro?", "Somente quem tem cargo de pastor. Na tela, os valores podem ser ocultados com um toque."],
   ["Vocês ajudam a começar?", "Sim. Todos os planos têm guia e vídeos. No Crescer e no Rede, a equipe importa a sua planilha de membros, e o Rede inclui treinamento online da secretaria e da tesouraria."],
 ];

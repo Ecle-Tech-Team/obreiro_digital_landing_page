@@ -5,9 +5,8 @@ const tela = (nome: string) => (SISTEMA ? `${SISTEMA}/pages/${nome}` : "/em-brev
 export const ENTRAR = tela("login");
 export const CADASTRAR = tela("cadastroIgreja");
 export const RECUPERAR = tela("recuperarSenha");
-// Endereço público deste site. Na Vercel, sem a variável, vale o domínio principal do projeto.
-const DOMINIO = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-export const SITE = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || (DOMINIO ? `https://${DOMINIO}` : "http://localhost:3005");
+// Endereço público deste site, usado no compartilhamento, no mapa do site e no endereço oficial da página.
+export const SITE = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || (process.env.NODE_ENV === "production" ? "https://ceifeiro.com.br" : "http://localhost:3005");
 export const EMAIL = "ecletecnologia@gmail.com";
 
 export const SECOES = [
