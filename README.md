@@ -17,9 +17,13 @@ npm run dev
 
 ## Publicar na Vercel
 
-Importe o repositório e mantenha as configurações sugeridas (Next.js, raiz do projeto). As variáveis são opcionais e estão em `.env.example`:
+1. Add New › Project › importe este repositório. Mantenha as configurações sugeridas (Next.js, raiz do projeto, branch `main`) e publique.
+2. Settings › Domains: adicione `ceifeiro.com.br` e `www.ceifeiro.com.br`, com o `www` redirecionando para o primeiro.
+3. No registro.br, na zona DNS do domínio, crie os registros que a Vercel mostrar. Ela emite o HTTPS sozinha quando o DNS responde.
 
-- `NEXT_PUBLIC_SISTEMA_URL`: endereço do sistema. Sem ela, "Entrar" e "Começar agora" levam à página "Em breve".
-- `NEXT_PUBLIC_SITE_URL`: só para forçar um domínio diferente do principal do projeto.
+Variáveis, todas opcionais (Settings › Environment Variables, ambiente Production):
 
-Depois de mudar uma variável, publique de novo: elas entram na página durante a montagem.
+- `NEXT_PUBLIC_SISTEMA_URL`: `https://app.ceifeiro.com.br`, quando o sistema estiver no ar. Sem ela, "Entrar" e "Testar grátis" levam à página "Em breve".
+- `NEXT_PUBLIC_SITE_URL`: só para usar um endereço diferente de `https://ceifeiro.com.br`.
+
+Depois de mudar uma variável, publique de novo: elas entram na página durante a montagem. O plano Hobby da Vercel é só para uso não comercial; para vender o Ceifeiro, use o Pro.
