@@ -10,7 +10,7 @@ type Recurso = [icone: keyof typeof ICONES, titulo: string, texto: string, tela:
 const PASTOR: Recurso[] = [
   ["pessoas", "Membros e departamentos", "Cadastro completo, aniversariantes do mês e novos convertidos em destaque.", "membros"],
   ["cracha", "Ceifeiros e cargos", "Cada ceifeiro com o seu acesso. O pastor decide quem entra e com qual cargo.", "ceifeiros"],
-  ["igreja", "Igrejas e congregações", "A matriz convida o pastor de cada filial e vê todas as igrejas ligadas.", "igrejas"],
+  ["igreja", "Igrejas e congregações", "A matriz convida o pastor de cada filial e acompanha os totais de todas em um só relatório.", "igrejas"],
   ["agenda", "Eventos e avisos", "Agenda da matriz e da igreja local, já pronta para o telão.", "eventos"],
   ["grafico", "Financeiro e relatórios", "Entradas e saídas por categoria, saldo na hora e resultado do período.", "financeiro"],
   ["caixa", "Estoque e pedidos", "Produtos, validade e pedidos entre a matriz e as congregações.", "estoque"],
