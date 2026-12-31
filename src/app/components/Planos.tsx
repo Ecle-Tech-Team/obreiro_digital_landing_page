@@ -6,10 +6,10 @@ import { CADASTRAR } from "../links";
 
 const SEM_LIMITE = Infinity;
 const PLANOS = [
-  { nome: "Semente", para: "Para a igreja pequena ou que está começando.", mes: "29,90", filiais: 0, membros: 150, itens: ["Sistema completo para 1 igreja", "Até 150 membros", "Guia e vídeos", "Suporte por email"] },
-  { nome: "Essencial", para: "Para a igreja com poucas congregações.", mes: "49,90", filiais: 3, membros: 300, itens: ["Todas as funções", "Matriz e até 3 filiais", "Relatório da rede", "Até 300 membros", "Guia e vídeos", "Suporte por email"] },
-  { nome: "Crescer", para: "Para a igreja com várias congregações.", mes: "89,90", filiais: 10, membros: SEM_LIMITE, itens: ["Todas as funções", "Matriz e até 10 filiais", "Relatório da rede", "Membros ilimitados", "Importação da sua planilha", "Suporte por email e WhatsApp"] },
-  { nome: "Rede", para: "Para campo, ministério ou convenção.", mes: "199,90", filiais: SEM_LIMITE, membros: SEM_LIMITE, itens: ["Todas as funções", "Matriz e filiais ilimitadas", "Relatório da rede", "Membros ilimitados", "Importação e treinamento online", "WhatsApp prioritário"] },
+  { nome: "Semeadura", para: "Para a igreja pequena ou que está começando.", mes: "29,90", filiais: 0, membros: 150, itens: ["Sistema completo para 1 igreja", "Até 150 membros", "Guia e vídeos", "Suporte por email"] },
+  { nome: "Lavoura", para: "Para a igreja com poucas congregações.", mes: "49,90", filiais: 3, membros: 300, itens: ["Todas as funções", "Matriz e até 3 filiais", "Relatório da rede", "Até 300 membros", "Guia e vídeos", "Suporte por email"] },
+  { nome: "Colheita", para: "Para a igreja com várias congregações.", mes: "89,90", filiais: 10, membros: SEM_LIMITE, itens: ["Todas as funções", "Matriz e até 10 filiais", "Relatório da rede", "Membros ilimitados", "Importação da sua planilha", "Suporte por email e WhatsApp"] },
+  { nome: "Seara", para: "Para campo, ministério ou convenção.", mes: "199,90", filiais: SEM_LIMITE, membros: SEM_LIMITE, itens: ["Todas as funções", "Matriz e filiais ilimitadas", "Relatório da rede", "Membros ilimitados", "Importação e treinamento online", "WhatsApp prioritário"] },
 ];
 const MAX_MEMBROS = 500, MAX_FILIAIS = 15;
 

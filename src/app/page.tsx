@@ -35,7 +35,7 @@ const TELAO = [
 
 const PASSOS = [
   ["Cadastro", "Crie a conta da igreja e do pastor responsável."],
-  ["Aprendizado", "Guia e vídeos em todos os planos. No Rede, treinamento online com a equipe."],
+  ["Aprendizado", "Guia e vídeos em todos os planos. No plano Seara, treinamento online com a equipe."],
   ["Registro", "Cadastre membros, ceifeiros e departamentos."],
   ["Pronto", "Os ceifeiros entram pelo celular e a rotina passa para o Ceifeiro."],
 ];
@@ -45,7 +45,7 @@ const DUVIDAS = [
   ["Os ceifeiros precisam de computador?", "Não. O app do ceifeiro foi feito para o celular: eventos, avisos, visitantes e pedidos ficam a um toque."],
   ["Dá para gerenciar as congregações?", "Sim. O pastor da matriz cadastra as igrejas, convida os pastores, publica eventos e avisos para todas, responde aos pedidos e acompanha os totais de cada uma no relatório da rede. Nomes de membros e lançamentos do financeiro ficam só com cada igreja."],
   ["Quem consegue ver o financeiro?", "Somente quem tem cargo de pastor. O pastor da matriz vê os totais das filiais, sem lançamentos nem nomes. Na tela, os valores podem ser ocultados com um toque."],
-  ["Vocês ajudam a começar?", "Sim. Todos os planos têm guia e vídeos. No Crescer e no Rede, a equipe importa a sua planilha de membros, e o Rede inclui treinamento online da secretaria e da tesouraria."],
+  ["Vocês ajudam a começar?", "Sim. Todos os planos têm guia e vídeos. Nos planos Colheita e Seara, a equipe importa a sua planilha de membros, e o Seara inclui treinamento online da secretaria e da tesouraria."],
 ];
 
 export default function Inicio() {
@@ -134,7 +134,7 @@ export default function Inicio() {
             <div className="sh c">
               <span className="eb">Planos</span>
               <h2 className="h2">Um plano que cabe na igreja</h2>
-              <p className="sub">O sistema completo em todos os planos. A partir do Essencial, entram as filiais e o relatório da rede.</p>
+              <p className="sub">O sistema completo em todos os planos. A partir do plano Lavoura, entram as filiais e o relatório da rede.</p>
             </div>
             <Planos />
           </div>
